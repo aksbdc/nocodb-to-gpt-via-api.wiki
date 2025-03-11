@@ -1,5 +1,7 @@
 ### Image Source
 
+![public-service-ai-resource-program-alaska-sbdc-2025-02-25](https://github.com/user-attachments/assets/ee9af504-a7b3-4d84-9e10-a9a177196660)
+
 ### Key Terms
 
 #### NocoDB
